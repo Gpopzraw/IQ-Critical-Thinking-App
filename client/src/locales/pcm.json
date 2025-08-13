@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "IQ & Critical Thinking",
+    "tagline": "Interactive, immersive learning wey fit work for all age and level",
+    "footer": "© 2025 IQ & Critical Thinking"
+  },
+  "levels": {
+    "beginner": "Beginner",
+    "beginner_desc": "Simple puzzles and games to build base skills.",
+    "intermediate": "Intermediary",
+    "intermediate_desc": "Challenges to make thinking strong wella.",
+    "advanced": "Advanced",
+    "advanced_desc": "Serious problems and AR/VR experiences."
+  }
+}

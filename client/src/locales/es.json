@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "IQ y Pensamiento Crítico",
+    "tagline": "Aprendizaje interactivo e inmersivo para todas las edades y niveles",
+    "footer": "© 2025 IQ y Pensamiento Crítico"
+  },
+  "levels": {
+    "beginner": "Principiante",
+    "beginner_desc": "Acertijos básicos para desarrollar habilidades.",
+    "intermediate": "Intermedio",
+    "intermediate_desc": "Desafíos para profundizar el razonamiento.",
+    "advanced": "Avanzado",
+    "advanced_desc": "Problemas complejos y experiencias AR/VR."
+  }
+}

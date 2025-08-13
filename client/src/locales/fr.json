@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "QI & Pensée Critique",
+    "tagline": "Apprentissage interactif et immersif pour tous âges et niveaux",
+    "footer": "© 2025 QI & Pensée Critique"
+  },
+  "levels": {
+    "beginner": "Débutant",
+    "beginner_desc": "Énigmes de base pour développer les compétences clés.",
+    "intermediate": "Intermédiaire",
+    "intermediate_desc": "Défis pour approfondir le raisonnement.",
+    "advanced": "Avancé",
+    "advanced_desc": "Problèmes complexes et expériences AR/VR."
+  }
+}

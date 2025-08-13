@@ -1,0 +1,61 @@
+{
+  "name": "iq-critical-thinking-app",
+  "version": "1.0.0",
+  "description": "Comprehensive IQ and Critical Thinking App with AR/VR support",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm install && npm run build && rm -rf ../server/dist/client && mkdir -p ../server/dist/client && cp -r dist/* ../server/dist/client",
+    "build:server": "cd server && npm install && npm run build",
+    "client:build": "cd client && npm run build",
+    "server:build": "cd server && npm run build",
+    "start": "cd server && npm start",
+    "test": "npm run client:test && npm run server:test",
+    "client:test": "cd client && npm test",
+    "server:test": "cd server && npm test",
+    "mobile:dev": "cd mobile && expo start",
+    "mobile:build": "cd mobile && expo build",
+    "unity:build": "cd unity && ./build.sh",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "deploy": "npm run build && npm run docker:build && npm run docker:up"
+  },
+  "keywords": [
+    "education",
+    "iq-test",
+    "critical-thinking",
+    "ar-vr",
+    "multilingual",
+    "cross-platform"
+  ],
+  "author": "IQ Critical Thinking Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "@types/winston": "^2.4.4",
+    "concurrently": "^8.2.0",
+    "eslint": "^8.45.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.1.6"
+  },
+  "workspaces": [
+    "client",
+    "server",
+    "mobile",
+    "shared"
+  ],
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.1",
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bcrypt": "^6.0.0",
+    "express-rate-limit": "^8.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "winston": "^3.17.0"
+  }
+}

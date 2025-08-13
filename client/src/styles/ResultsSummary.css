@@ -1,0 +1,105 @@
+.results-summary {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.score-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.score-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1976d2, #64b5f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(25, 118, 210, 0.3);
+}
+
+.weak-areas {
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.weak-areas h3 {
+  color: #d32f2f;
+  margin-top: 0;
+}
+
+.weak-areas ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.weak-areas li {
+  margin-bottom: 5px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.review-btn,
+.retake-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.review-btn {
+  background-color: #1976d2;
+  color: white;
+}
+
+.retake-btn {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.review-btn:hover {
+  background-color: #1565c0;
+}
+
+.retake-btn:hover {
+  background-color: #e0e0e0;
+}
+
+@media (max-width: 600px) {
+  .results-summary {
+    padding: 15px;
+  }
+  
+  .score-circle {
+    width: 100px;
+    height: 100px;
+    font-size: 1.5rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

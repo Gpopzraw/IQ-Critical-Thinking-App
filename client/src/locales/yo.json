@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "IQ ati Ironu Pípé",
+    "tagline": "Ẹ̀kọ́ ìbáṣepọ̀ tí ó kún fún ìmúláradá fún gbogbo ọjọ́-ori àti ipele",
+    "footer": "© 2025 IQ ati Ironu Pípé"
+  },
+  "levels": {
+    "beginner": "Olubẹrẹ",
+    "beginner_desc": "Awon ìṣeré àti ìdánwò ìpilẹ̀ṣẹ̀ láti kọ́ ọgbọn ipilẹ.",
+    "intermediate": "Arin",
+    "intermediate_desc": "Àwọn ìṣòro láti jinlẹ̀ sí ìrònú.",
+    "advanced": "To ti ga",
+    "advanced_desc": "Ìṣòro to nira ati iriri AR/VR."
+  }
+}

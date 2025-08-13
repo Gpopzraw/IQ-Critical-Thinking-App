@@ -1,0 +1,75 @@
+.question-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.question-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.question-header h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  padding: 12px 15px;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+  transition: all 0.2s ease;
+}
+
+.option.selected {
+  background-color: #e3f2fd;
+  border-left: 4px solid #1976d2;
+}
+
+.option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.option input[type="radio"] {
+  margin: 0;
+}
+
+.theory-notice,
+.practical-notice {
+  padding: 12px;
+  background-color: #fff8e1;
+  border-radius: 6px;
+  color: #5d4037;
+  font-style: italic;
+}
+
+.question-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .question-card {
+    padding: 15px;
+  }
+  
+  .question-header h3 {
+    font-size: 1.1rem;
+  }
+}

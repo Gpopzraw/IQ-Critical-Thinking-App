@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "IQ & Tunani Mai Zurfi",
+    "tagline": "Koyan dabaru cikin hulɗa da nutsuwa ga kowane zamani da mataki",
+    "footer": "© 2025 IQ & Tunani Mai Zurfi"
+  },
+  "levels": {
+    "beginner": "Farko",
+    "beginner_desc": "Wasanni da tambayoyi na asali don gina ƙwarewa.",
+    "intermediate": "Matsakaici",
+    "intermediate_desc": "Kalubale don zurfafa tunani.",
+    "advanced": "Na gaba",
+    "advanced_desc": "Matsaloli masu rikitarwa da gogewar AR/VR."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "IQ na Echiche Dị Omimi",
+    "tagline": "Mmụta nke na-eme ka obi dịrị onye ọ bụla mma na ọkwa dị iche iche",
+    "footer": "© 2025 IQ na Echiche Dị Omimi"
+  },
+  "levels": {
+    "beginner": "Mmalite",
+    "beginner_desc": "Ajụjụ na egwuregwu nkekọ iji wulite nkà bụ isi.",
+    "intermediate": "Etiti",
+    "intermediate_desc": "Ihe ịma aka iji mụbaa nghọta na echiche.",
+    "advanced": "Elu",
+    "advanced_desc": "Nsogbu siri ike na ahụmịhe AR/VR."
+  }
+}
